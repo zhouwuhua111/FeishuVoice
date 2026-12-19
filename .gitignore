@@ -1,0 +1,9 @@
+# Runtime logs / machine-specific overrides
+*.log
+reader-path.txt
+
+# Local build / IDE artifacts
+.vs/
+bin/
+obj/
+*.user
